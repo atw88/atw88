@@ -35,9 +35,7 @@ for (int32_t y = 0; y < h; ++y) {
             f.z += 25.0f / d / z;
             f.w += 1.0f / d / z;
         }
-        f.x = tanhf(f.x / 200.0f);
-        f.y = tanhf(f.y / 200.0f);
-        f.z = tanhf(f.z / 200.0f);    
+        f = v4tanhf(v4fmul(f, 1.0f / 200.0f));
     }
 }
 ```
