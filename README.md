@@ -1,20 +1,4 @@
-## Hi there 👋
-
-<!--
-**atw88/atw88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+![Splash](images/splash.png)
 ```c
 for (int32_t y = 0; y < h; ++y) {
     for (int32_t x = 0; x < w; ++x) {
@@ -39,4 +23,3 @@ for (int32_t y = 0; y < h; ++y) {
     }
 }
 ```
-![Splash](images/splash.png)
