@@ -5,7 +5,7 @@ for (int32_t y = 0; y < h; ++y) {
         v3_t c = (v3_t){ (float)x + 0.5f, (float)y + 0.5f, 0.0f };
         v4_t f = (v4_t){ 0.0f, 0.0f, 0.0f, 0.0f };
         v3_t p, v;
-        float i, z, d = 0.0f;
+        float i = 0.0f, z = 0.0f, d = 0.0f;
         while (++i <= 75.0f) {
             const float ti = t + i;
             v = v3normal(v3cos((v3_t){ ti / 2.0f + 4.2f, ti / 2.0f + 4.0f, ti / 2.0f + 0.0f }));
